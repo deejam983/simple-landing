@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Моя компания — простые решения</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: #fff;
+      padding: 20px;
+    }
+
+    header h1 { font-size: 3rem; margin-bottom: 16px; }
+    header p { font-size: 1.25rem; max-width: 600px; margin-bottom: 32px; opacity: 0.9; }
+
+    .btn {
+      display: inline-block;
+      background: #fff;
+      color: #667eea;
+      padding: 14px 36px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: transform 0.2s;
+    }
+    .btn:hover { transform: scale(1.05); }
+
+    section {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    section h2 { font-size: 2rem; margin-bottom: 40px; }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      padding: 32px 24px;
+      border-radius: 12px;
+      background: #f7f7fb;
+    }
+
+    .card h3 { margin-bottom: 12px; color: #667eea; }
+
+    footer {
+      background: #222;
+      color: #aaa;
+      text-align: center;
+      padding: 24px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Делаем просто</h1>
+    <p>Помогаем вашему бизнесу расти с помощью простых и понятных решений.</p>
+    <a href="#contact" class="btn">Связаться с нами</a>
+  </header>
+
+  <section>
+    <h2>Почему мы</h2>
+    <div class="features">
+      <div class="card">
+        <h3>Быстро</h3>
+        <p>Запуск проекта за считанные дни, а не месяцы.</p>
+      </div>
+      <div class="card">
+        <h3>Надёжно</h3>
+        <p>Проверенные технологии и поддержка после запуска.</p>
+      </div>
+      <div class="card">
+        <h3>Выгодно</h3>
+        <p>Честные цены без скрытых платежей.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Контакты</h2>
+    <p>Напишите нам: <a href="mailto:hello@example.com">hello@example.com</a></p>
+  </section>
+
+  <footer>
+    &copy; 2026 Моя компания. Все права защищены.
+  </footer>
+
+</body>
+</html>
